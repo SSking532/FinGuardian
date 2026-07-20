@@ -1,3 +1,5 @@
+IMPORTANT-> The dataset uploaded here is just for reference, the model was trained on kaggle dataset.
+
 # 🛡️ FinGuardian
 
 ## AI Powered Financial Fraud Detection System
