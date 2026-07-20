@@ -1,0 +1,348 @@
+/* =========================================
+   FinGuardian Professional Theme
+========================================= */
+
+html, body, [data-testid="stAppViewContainer"]{
+    background:#EEF3F9;
+    color:#1F2937;
+    font-family:"Segoe UI",sans-serif;
+}
+
+/* Hide Streamlit */
+#MainMenu{
+visibility:hidden;
+}
+
+footer{
+visibility:hidden;
+}
+
+header{
+visibility:hidden;
+}
+
+/* =========================================
+SIDEBAR
+========================================= */
+
+section[data-testid="stSidebar"]{
+    background:#16213E;
+    border-right:2px solid #23395D;
+}
+
+section[data-testid="stSidebar"] *{
+    color:white !important;
+}
+
+/* Sidebar Logo */
+
+.sidebar-title{
+    text-align:center;
+    font-size:30px;
+    font-weight:700;
+    margin-top:8px;
+}
+
+.sidebar-subtitle{
+    text-align:center;
+    font-size:14px;
+    color:#C8D6E5 !important;
+    margin-bottom:20px;
+}
+
+/* Navigation */
+
+div[data-testid="stSidebarNav"]{
+
+    margin-top:20px;
+}
+
+div[data-testid="stSidebarNav"] li{
+
+    border-radius:12px;
+
+    margin-bottom:8px;
+
+    transition:.2s;
+}
+
+div[data-testid="stSidebarNav"] li:hover{
+
+    background:#2C74B3;
+}
+
+div[data-testid="stSidebarNav"] a{
+
+    font-size:16px;
+
+    font-weight:500;
+}
+
+/* =========================================
+PAGE CONTAINER
+========================================= */
+
+.block-container{
+
+    background:white;
+
+    padding:2rem;
+
+    border-radius:20px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+    margin-top:15px;
+}
+
+/* =========================================
+HEADINGS
+========================================= */
+
+h1{
+
+    color:#173B6C;
+
+    font-size:42px;
+
+    font-weight:700;
+}
+
+h2{
+
+    color:#24527A;
+
+    font-weight:600;
+}
+
+h3{
+
+    color:#2C74B3;
+}
+
+/* =========================================
+BUTTONS
+========================================= */
+
+.stButton>button{
+
+    width:100%;
+
+    height:50px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#2563EB;
+
+    color:white;
+
+    font-weight:600;
+
+    font-size:17px;
+
+    transition:.25s;
+}
+
+.stButton>button:hover{
+
+    background:#1D4ED8;
+
+    transform:translateY(-2px);
+
+    box-shadow:0 8px 20px rgba(37,99,235,.25);
+}
+
+/* =========================================
+METRIC CARDS
+========================================= */
+
+div[data-testid="stMetric"]{
+
+    background:white;
+
+    border-left:6px solid #2563EB;
+
+    border-radius:18px;
+
+    padding:18px;
+
+    box-shadow:0 6px 15px rgba(0,0,0,.08);
+}
+
+/* =========================================
+INFO BOXES
+========================================= */
+
+div[data-baseweb="notification"]{
+
+    border-radius:15px;
+}
+
+/* =========================================
+DATAFRAME
+========================================= */
+
+.stDataFrame{
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+    box-shadow:0 6px 15px rgba(0,0,0,.08);
+}
+
+/* =========================================
+INPUTS
+========================================= */
+
+.stSelectbox,
+.stNumberInput,
+.stTextInput{
+
+    background:white;
+
+    border-radius:12px;
+}
+
+/* =========================================
+FILE UPLOADER
+========================================= */
+
+.stFileUploader{
+
+    background:white;
+
+    padding:18px;
+
+    border-radius:15px;
+
+    box-shadow:0 6px 15px rgba(0,0,0,.08);
+}
+
+/* =========================================
+PROGRESS BAR
+========================================= */
+
+.stProgress>div>div{
+
+    background:#2563EB;
+}
+
+/* =========================================
+SUCCESS
+========================================= */
+
+.stSuccess{
+
+    border-radius:15px;
+
+    background:#DCFCE7;
+}
+
+/* =========================================
+WARNING
+========================================= */
+
+.stWarning{
+
+    border-radius:15px;
+
+    background:#FEF3C7;
+}
+
+/* =========================================
+ERROR
+========================================= */
+
+.stError{
+
+    border-radius:15px;
+
+    background:#FEE2E2;
+}
+
+/* =========================================
+INFO
+========================================= */
+
+.stInfo{
+
+    border-radius:15px;
+
+    background:#DBEAFE;
+}
+
+/* =========================================
+TABLE
+========================================= */
+
+table{
+
+    border-radius:12px;
+
+    overflow:hidden;
+}
+
+/* =========================================
+SCROLLBAR
+========================================= */
+
+::-webkit-scrollbar{
+
+    width:10px;
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#B8C5D6;
+
+    border-radius:30px;
+}
+
+::-webkit-scrollbar-track{
+
+    background:#EDF2F7;
+}
+
+/* =========================================
+CUSTOM CARD
+========================================= */
+
+.card{
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:25px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+    margin-bottom:20px;
+}
+
+/* =========================================
+DIVIDER
+========================================= */
+
+hr{
+
+    border:none;
+
+    height:1px;
+
+    background:#DCE3EB;
+}
+
+/* =========================================
+EXPANDER
+========================================= */
+
+.streamlit-expanderHeader{
+
+    font-weight:600;
+
+    color:#173B6C;
+}

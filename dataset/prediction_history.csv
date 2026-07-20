@@ -1,0 +1,16 @@
+Amount,Fraud Probability,Prediction
+4.99,0.0,Genuine
+149.62,0.0,Genuine
+123.5,0.0,Genuine
+123.5,0.0,Genuine
+27.5,0.0,Genuine
+149.62,0.0,Genuine
+378.66,0.0,Genuine
+149.62,0.0,Genuine
+5.99,0.0,Genuine
+14.48,0.0,Genuine
+106.55,100.0,Fraud
+106.55,100.0,Fraud
+123.5,0.0,Genuine
+106.55,100.0,Fraud
+93.2,0.0,Genuine
